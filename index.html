@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shalev Active</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAEDklEQVR42u3dO3JUMRAF0LFKqUMi1sISnBN7EU4pdkPOElgLkTdB4ITCFMy80ZPU3efGfKzWmZbeR+OHx5fni8jRNCUQgAQgAUgAEgFIABKABCARgAQgAUgAEgFIABKABCARgAQgAUgAEoBEABKABCABSAQgAUgAEoBEABKABCDJla4Eb/n56ftNf/7jjydFKw3oVjH//utlPXVohv/LpTB1bs777ypI6tyQBNB2dP7686Rk1LnRkC7uA+2vJ+iPWqIDRZyPNItaRwejoktYmoUg9EC6imtFtTpQPj2hh9aU2ABLLGHp6QRdzho9hpwcUEE9gQbeFNHw0wIqridEEZrCMZQQED1RCtIUi6FUgOiJVRznwiQRIO0nXIma0jCUARA9QctlDyTxAWk/cYvWFIIhS5hUBaT9RC+gDiRhAWk/CcrY6GHIEib2QJXy+esrQNavu/QMN7SqpDrQst6Tow817WfhyjXW0JLC6kCL9z3R+xBA63fNoQ0161em67L55dWBdsERtA8BtFFriWioWb/2WZi+ffkQrsg6UCo9ljB6AKKnjJ6pgIpsgHbQM7PUOpDH7ACF1RN68QKIHoDoKQLII7DJeqYVXAdy0Q4QPQDRAxA95fQARA9A9AAU6GECPZkBnXRmr/KjrkKAzj6zV/l2c35AZ5/ZoyczoA3P7BXRkwHQhDN7Ns5pAV0ztXcaoictoOun9rAhetICunVqDxiiZyNAw38L+oHZOvWQ6G56pv3a+VbqtayTjqnX7D0ZNtFnGKKn1mX8WEMeVlS8kTjKkNvNWwM6dVt3v6FMeqbtoFM9TL3HkN4D0Ixre3ryv1A2wRA9ywDNWZtPneD99czcAKV9J/qkadZ7Cr1UP3yy6dkC0MwGO3DKo+iZvH7lP9YzZOL1ntLnwu6cfnq2AzS/zRZBML+whU6mHjOk/WwKaMln5VYNsfQsKWm5s/HXm9B7ADoug54AgFa13P/6iKhnYTFbzWHTMyr9Uvh7Un9/Dm/ZOpaHx5fntT+BbwAO3cV9Q5kEB7ThTkj7CdaBGIpbNEuYpACkCQUtV1MUevIsYQyFK5E9kOQCpAnFKk5TJnoSLmEMRSlIUzJ60m6iGdq/CE35DD/5ZXxZQyEG3pTSkC8V3kh8K2iFt89ifVqa4hpgrUcZiQ1FHFqPW+hMy1ncT0VTdAOpe6wneitK8BnoaT7BsRilaZ/NNsKP6mTqnxOzZzdKef3YE18P78Mo8a2HXuGm3CpJFZ7A9FLPleZIKvXkrpd9QjkWU9lXBop+vcv7Kb/Vk5fdqgMC4uI+kAAkAAlAIgAJQAKQACQCkAAkAAlAIgAJQAKQACQCkAAkAAlAApAIQAKQACQAiQAkAAlAApAIQAKQACQAibzLL8cI0LeAOBU8AAAAAElFTkSuQmCC">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAEDklEQVR42u3dO3JUMRAF0LFKqUMi1sISnBN7EU4pdkPOElgLkTdB4ITCFMy80ZPU3efGfKzWmZbeR+OHx5fni8jRNCUQgAQgAUgAEgFIABKABCARgAQgAUgAEgFIABKABCARgAQgAUgAEoBEABKABCABSAQgAUgAEoBEABKABCDJla4Eb/n56ftNf/7jjydFKw3oVjH//utlPXVohv/LpTB1bs777ypI6tyQBNB2dP7686Rk1LnRkC7uA+2vJ+iPWqIDRZyPNItaRwejoktYmoUg9EC6imtFtTpQPj2hh9aU2ABLLGHp6QRdzho9hpwcUEE9gQbeFNHw0wIqridEEZrCMZQQED1RCtIUi6FUgOiJVRznwiQRIO0nXIma0jCUARA9QctlDyTxAWk/cYvWFIIhS5hUBaT9RC+gDiRhAWk/CcrY6GHIEib2QJXy+esrQNavu/QMN7SqpDrQst6Tow817WfhyjXW0JLC6kCL9z3R+xBA63fNoQ0161em67L55dWBdsERtA8BtFFriWioWb/2WZi+ffkQrsg6UCo9ljB6AKKnjJ6pgIpsgHbQM7PUOpDH7ACF1RN68QKIHoDoKQLII7DJeqYVXAdy0Q4QPQDRAxA95fQARA9A9AAU6GECPZkBnXRmr/KjrkKAzj6zV/l2c35AZ5/ZoyczoA3P7BXRkwHQhDN7Ns5pAV0ztXcaoictoOun9rAhetICunVqDxiiZyNAw38L+oHZOvWQ6G56pv3a+VbqtayTjqnX7D0ZNtFnGKKn1mX8WEMeVlS8kTjKkNvNWwM6dVt3v6FMeqbtoFM9TL3HkN4D0Ixre3ryv1A2wRA9ywDNWZtPneD99czcAKV9J/qkadZ7Cr1UP3yy6dkC0MwGO3DKo+iZvH7lP9YzZOL1ntLnwu6cfnq2AzS/zRZBML+whU6mHjOk/WwKaMln5VYNsfQsKWm5s/HXm9B7ADoug54AgFa13P/6iKhnYTFbzWHTMyr9Uvh7Un9/Dm/ZOpaHx5fntT+BbwAO3cV9Q5kEB7ThTkj7CdaBGIpbNEuYpACkCQUtV1MUevIsYQyFK5E9kOQCpAnFKk5TJnoSLmEMRSlIUzJ60m6iGdq/CE35DD/5ZXxZQyEG3pTSkC8V3kh8K2iFt89ifVqa4hpgrUcZiQ1FHFqPW+hMy1ncT0VTdAOpe6wneitK8BnoaT7BsRilaZ/NNsKP6mTqnxOzZzdKef3YE18P78Mo8a2HXuGm3CpJFZ7A9FLPleZIKvXkrpd9QjkWU9lXBop+vcv7Kb/Vk5fdqgMC4uI+kAAkAAlAIgAJQAKQACQCkAAkAAlAIgAJQAKQACQCkAAkAAlAApAIQAKQACQAiQAkAAlAApAIQAKQACQAibzLL8cI0LeAOBU8AAAAAElFTkSuQmCC">
+<meta name="theme-color" content="#0d7662">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Secular+One&display=swap">
+<style>
+:root{--bg:#eef4f1;--card:#fff;--ink:#12261f;--muted:#56695f;--line:#d3e0da;--go:#0d7662;--go-ink:#fff;--coin:#f2b315;--coin-ink:#4a3400;--plum:#7b2f68}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1a16;--card:#16251f;--ink:#e8f2ed;--muted:#9db3a8;--line:#2a3d35;--go:#3cc0a3;--go-ink:#04221b;--plum:#e59acf;color-scheme:dark}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,Arial,sans-serif}
+main,#gate{max-width:480px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top,0px)) 16px calc(40px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:26px}
+#gate{text-align:center;padding-top:18vh}
+h1,h2{font-family:'Secular One',Rubik,sans-serif;font-weight:400;margin:0}h1{font-size:1.6rem}h2{font-size:1.2rem;margin-bottom:10px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.hero{display:flex;align-items:center;gap:18px}
+.coin{width:112px;height:112px;flex:none;border-radius:50%;background:var(--coin);color:var(--coin-ink);display:grid;place-content:center;text-align:center;border:6px double var(--coin-ink);font-family:'Secular One',sans-serif}
+.coin b{font-weight:400;font-size:2rem;line-height:1}.coin span{font-size:.8rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:9px 14px;min-height:44px}
+button.primary{background:var(--go);border-color:var(--go);color:var(--go-ink);font-weight:700}
+button:disabled{opacity:.45}
+button[aria-pressed=true]{border-color:var(--go);box-shadow:inset 0 0 0 2px var(--go);font-weight:700}
+input{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;width:100%;min-width:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}.chips button{padding:8px 0}
+.wide{width:100%}
+ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.row>div{flex:1;min-width:0;overflow-wrap:anywhere}
+small{color:var(--muted);display:block}
+.bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--go)}
+.done .bar i{background:var(--coin)}
+.price{flex:none!important;color:var(--plum);font-weight:700;direction:ltr}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}.stats b{display:block;font-size:1.6rem}
+form{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:10px}#add{grid-template-columns:1fr 84px auto}
+#msg{border-color:var(--plum);color:var(--plum);font-weight:500}
+#note{min-height:1.5em;margin:8px 0 0;color:var(--plum);font-weight:500}
+</style>
+</head>
+<body>
+<div id="gate">
+  <h1>Shalev Active</h1>
+  <p id="gtext">טוענים…</p>
+  <button class="primary" id="login" hidden>כניסה עם Google</button>
+  <button id="switch" hidden>החלפת חשבון</button>
+</div>
+<main id="app" hidden>
+  <div class="top"><h1>Shalev Active</h1><button id="out">יציאה</button></div>
+  <div class="hero"><div class="coin"><div><b id="bal">–</b><br><span>מטבעות</span></div></div><p id="cheer"></p></div>
+  <div class="card" id="msg" hidden></div>
+
+  <section id="coach" hidden>
+    <h2>השבוע שלה</h2>
+    <div class="card stats"><div><b id="s-today">0</b>צעדים היום</div><div><b id="s-steps">0</b>צעדים השבוע</div><div><b id="s-gym">0</b>אימוני כוח</div></div>
+    <form id="say"><input id="say-text" maxlength="140" placeholder="מילה טובה בשבילה" aria-label="הודעה"><button>שליחה</button></form>
+  </section>
+
+  <section id="logbox" hidden>
+    <h2 id="today">צעדים היום</h2>
+    <p><small>הצעדים מתעדכנים כשפותחים את אפליקציית Shalev Active. מטבע לכל 100 צעדים, עד 150 ביום.</small></p>
+    <div class="card">
+      <b>אימון כוח</b>
+      <div class="chips" id="mins"></div>
+      <button class="primary wide" id="save"></button>
+    </div>
+  </section>
+  <p id="note" role="status"></p>
+
+  <section><h2>אתגרי השבוע</h2><ul id="ch"></ul></section>
+  <section><h2>חנות הפרסים</h2><ul id="shop"></ul>
+    <form id="add" hidden><input id="r-name" placeholder="פרס חדש" maxlength="60" required><input id="r-cost" type="number" min="1" max="100000" placeholder="מחיר" required><button>הוספה</button></form>
+  </section>
+  <section><h2>היסטוריה</h2><ul id="hist"></ul></section>
+</main>
+<script type="module">
+const $=id=>document.getElementById(id);
+const DEMO=new URLSearchParams(location.search).get('demo'); // ?demo=her או ?demo=coach, בלי שמירה
+const ROLES={'7a6618d9784fad2ac7e1ab1dae160d574f9da0eba612d64b0e1a7a28e08146b0':'athlete','2dbf49cd1d99421ec0083180da45c12b72229a3632a9168a0f0f0fa7f0a0a0f5':'coach'};
+const KINDS={walk:{name:'הליכה',rate:1},gym:{name:'אימון כוח',rate:1.5}};
+const MINS=[15,30,45,60];
+const CH=[
+ {name:'3 ימים של 6,000 צעדים ומעלה',goal:3,bonus:50,val:w=>w.filter(e=>e.kind==='steps'&&e.steps>=6000).length},
+ {name:'2 אימוני כוח',goal:2,bonus:60,val:w=>w.filter(e=>e.kind==='gym').length},
+ {name:'35,000 צעדים בשבוע',goal:35000,bonus:80,val:w=>w.reduce((s,e)=>s+(e.steps||0),0)}];
+const DEFAULTS=[['dishes','ערב בלי כלים',120],['breakfast','ארוחת בוקר למיטה',200],['massage','עיסוי 30 דקות',350],['date','דייט על חשבוני',700]];
+let role=null,log=[],steps=[],rewards=[],msg='',store=null,kind='gym',min=30,arm=null,seen={},unsubs=[];
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const weekOf=s=>{const [y,m,d]=s.split('-').map(Number),t=new Date(y,m-1,d);t.setDate(t.getDate()-t.getDay());return ymd(t)};
+const newId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+function el(tag,text,cls){const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n}
+function btn(text,fn,cls){const b=el('button',text,cls);b.type='button';b.onclick=fn;return b}
+function row(title,sub,...acts){const li=el('li',null,'card row'),d=el('div');d.append(el('div',title),el('small',sub));li.append(d,...acts);return li}
+function sure(key,text,ask,fn){return btn(arm===key?ask:text,()=>{if(arm===key){arm=null;fn()}else arm=key;render()},arm===key?'primary':'')}
+// בלי await: בלי חיבור הכתיבה נשמרת בטלפון ומסתנכרנת כשיש רשת
+function write(p,ok){$('note').textContent=ok||'';p.catch(()=>{$('note').textContent='השמירה נכשלה. בדקו את החיבור וההרשאות.'})}
+function render(){
+  if(!role)return;
+  const her=role==='athlete',all=[...log,...steps.map(x=>({id:'s'+x.id,kind:'steps',date:x.date,steps:x.steps,min:0,coins:Math.min(150,Math.floor(x.steps/100)),ts:new Date(x.date+'T12:00').getTime()}))].sort((a,b)=>b.ts-a.ts),weeks={};
+  all.filter(e=>e.kind!=='redeem').forEach(e=>(weeks[weekOf(e.date)]??=[]).push(e));
+  let bal=all.reduce((s,e)=>s+e.coins,0);
+  Object.values(weeks).forEach(w=>CH.forEach(c=>{if(c.val(w)>=c.goal)bal+=c.bonus}));
+  const week=weeks[weekOf(ymd(new Date()))]||[],prizes=[...rewards].sort((a,b)=>a.cost-b.cost);
+  $('bal').textContent=bal;
+  const next=prizes.find(r=>r.cost>bal),waiting=all.filter(e=>e.kind==='redeem'&&!e.given).length;
+  $('cheer').textContent=her?(next?'עוד '+(next.cost-bal)+' מטבעות ל"'+next.name+'"':'כל הכבוד! ממשיכים לזוז.'):(waiting?'פרסים שמחכים לך: '+waiting:'אין פרסים שמחכים לך.');
+  $('msg').hidden=!(her&&msg);$('msg').textContent='💌 '+msg;
+  $('coach').hidden=her;$('logbox').hidden=!her;$('add').hidden=her;
+  const today=ymd(new Date()),todaySteps=steps.find(x=>x.date===today)?.steps||0;
+  $('s-today').textContent=todaySteps.toLocaleString('he-IL');
+  $('s-steps').textContent=week.reduce((s,e)=>s+(e.steps||0),0).toLocaleString('he-IL');
+  $('today').textContent=todaySteps.toLocaleString('he-IL')+' צעדים היום';
+  $('s-gym').textContent=week.filter(e=>e.kind==='gym').length;
+  const c=Math.round(min*KINDS[kind].rate);
+  $('save').textContent='שמירה: '+min+' דקות, \u200E+'+c+' מטבעות';
+  [...$('mins').children].forEach((b,i)=>b.setAttribute('aria-pressed',MINS[i]===min));
+  $('ch').replaceChildren(...CH.map(ch=>{
+    const v=ch.val(week),done=v>=ch.goal,li=el('li',null,'card'+(done?' done':'')),top=el('div',null,'row'),bar=el('div',null,'bar'),i=el('i');
+    top.append(el('div',ch.name),el('div','+'+ch.bonus,'price'));i.style.width=Math.min(100,v/ch.goal*100)+'%';bar.append(i);
+    li.append(top,el('small',done?'הושלם! הבונוס נוסף':v+' מתוך '+ch.goal),bar);return li}));
+  $('shop').replaceChildren(...prizes.map(r=>{
+    let b;
+    if(her){b=sure('buy'+r.id,'מימוש','בטוחה?',()=>write(store.set('active_log',newId(),{kind:'redeem',name:r.name,min:0,coins:-r.cost,given:false,date:ymd(new Date()),ts:Date.now()}),'מומש! הפרס מחכה לך אצלו.'));b.disabled=bal<r.cost}
+    else b=sure('rm'+r.id,'✕','למחוק?',()=>write(store.del('active_rewards',r.id)));
+    return row(r.name,r.cost+' מטבעות',b)}));
+  $('hist').replaceChildren(...(all.length?all.slice(0,60).map(e=>{
+    const redeem=e.kind==='redeem',day=new Date(e.ts).toLocaleDateString('he-IL',{weekday:'short',day:'numeric',month:'numeric'});
+    const title=e.kind==='steps'?e.steps.toLocaleString('he-IL')+' צעדים':redeem?'פרס: '+e.name:KINDS[e.kind].name+', '+e.min+' דקות';
+    const sub=day+' · \u200E'+(e.coins>0?'+':'')+e.coins+' מטבעות'+(redeem?(e.given?' · ניתן':' · ממתין'):'');
+    const acts=[];
+    if(her&&e.kind!=='steps'&&!(redeem&&e.given))acts.push(sure('del'+e.id,'ביטול','לבטל?',()=>write(store.del('active_log',e.id))));
+    if(!her&&redeem&&!e.given)acts.push(btn('נתתי',()=>write(store.update('active_log',e.id,{given:true})),'primary'));
+    return row(title,sub,...acts)}):[el('li','עוד אין פעילויות.','card')]));
+}
+MINS.forEach(m=>$('mins').append(btn(m+' דק׳',()=>{min=m;render()})));
+$('save').onclick=()=>{const c=Math.round(min*KINDS[kind].rate);write(store.set('active_log',newId(),{kind,min,coins:c,date:ymd(new Date()),ts:Date.now()}),'כל הכבוד! נוספו '+c+' מטבעות.')};
+$('add').onsubmit=ev=>{ev.preventDefault();const name=$('r-name').value.trim(),cost=Math.round(+$('r-cost').value);if(!name||cost<1)return;write(store.set('active_rewards',newId(),{name,cost}));ev.target.reset()};
+$('say').onsubmit=ev=>{ev.preventDefault();write(store.set('active_meta','message',{text:$('say-text').value.trim()}),'ההודעה נשלחה.');ev.target.reset()};
+// הצעדים מגיעים מאפליקציית האנדרואיד בתוך הכתובת: #steps=2026-12-26:5321,...
+let incoming=[];
+function takeSteps(){
+  if(!location.hash.startsWith('#steps='))return;
+  incoming=location.hash.slice(7).split(',').map(p=>p.split(':')).filter(([d,n])=>/^\d{4}-\d{2}-\d{2}$/.test(d)&&/^\d{1,6}$/.test(n)).map(([date,n])=>({date,steps:+n}));
+  history.replaceState(null,'',location.pathname+location.search);
+  saveSteps();
+}
+function saveSteps(){
+  if(role!=='athlete'||!store||!incoming.length)return;
+  incoming.forEach(x=>write(store.set('active_steps',x.date,x),'הצעדים עודכנו.'));
+  incoming=[];
+}
+addEventListener('hashchange',takeSteps);
+function gate(text,login,sw){$('gate').hidden=false;$('app').hidden=true;$('gtext').textContent=text;$('login').hidden=!login;$('switch').hidden=!sw}
+function show(){$('gate').hidden=true;$('app').hidden=false;render()}
+
+if(DEMO){
+  role=DEMO==='coach'?'coach':'athlete';
+  rewards=DEFAULTS.map(([id,name,cost])=>({id,name,cost}));
+  steps=[{id:ymd(new Date()),date:ymd(new Date()),steps:6420}];
+  const data={active_log:()=>log,active_rewards:()=>rewards};
+  store={set:async(c,id,d)=>{if(c==='active_meta')msg=d.text;else data[c]().push({id,...d});render()},
+    update:async(c,id,d)=>{Object.assign(data[c]().find(x=>x.id===id),d);render()},
+    del:async(c,id)=>{const a=data[c](),i=a.findIndex(x=>x.id===id);if(i>=0)a.splice(i,1);render()}};
+  $('out').hidden=true;show();
+}else start().catch(e=>{console.error(e);gate('לא הצלחנו להתחבר. בדקו את החיבור ורעננו.')});
+
+async function start(){
+  const V='https://www.gstatic.com/firebasejs/13.4.0/';
+  const [{initializeApp},A,F]=await Promise.all([import(V+'firebase-app.js'),import(V+'firebase-auth.js'),import(V+'firebase-firestore.js')]);
+  const app=initializeApp({apiKey:"AIzaSyAF8q-qdiuPKG87aBBhCQE8lwCx_Fo__90",authDomain:"stock-food-b7905.firebaseapp.com",projectId:"stock-food-b7905",appId:"1:362316825685:web:a93e9e7a77fdfca92f40dc"},'active');
+  const auth=A.getAuth(app);
+  let fs;try{fs=F.initializeFirestore(app,{localCache:F.persistentLocalCache({tabManager:F.persistentMultipleTabManager()})})}catch{fs=F.initializeFirestore(app,{})}
+  store={set:(c,id,d)=>F.setDoc(F.doc(fs,c,id),d),update:(c,id,d)=>F.updateDoc(F.doc(fs,c,id),d),del:(c,id)=>F.deleteDoc(F.doc(fs,c,id))};
+  const provider=new A.GoogleAuthProvider();provider.setCustomParameters({prompt:'select_account'});
+  $('login').onclick=async()=>{try{await A.signInWithPopup(auth,provider)}catch(e){
+    if(e.code==='auth/popup-blocked')A.signInWithRedirect(auth,provider);
+    else if(e.code==='auth/unauthorized-domain')gate('צריך להוסיף את כתובת האתר ב־Firebase: Authentication ← Settings ← Authorized domains.',true);
+    else if(e.code!=='auth/popup-closed-by-user')gate('הכניסה לא הצליחה, נסו שוב.',true)}};
+  $('switch').onclick=$('out').onclick=()=>A.signOut(auth);
+  A.onAuthStateChanged(auth,async user=>{
+    unsubs.forEach(u=>u());unsubs=[];role=null;log=[];steps=[];rewards=[];msg='';seen={};
+    if(!user){gate('מתחברים פעם אחת וזהו.',true);return}
+    const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode((user.email||'').toLowerCase()));
+    role=ROLES[[...new Uint8Array(bytes)].map(b=>b.toString(16).padStart(2,'0')).join('')];
+    if(!role){gate('לחשבון '+user.email+' אין גישה.',false,true);return}
+    show();saveSteps();
+    const fail=()=>{role=null;gate('אין גישה לנתונים. ודאו שהחוקים ב־Firebase פורסמו.',false,true)};
+    const list=s=>s.docs.map(d=>({id:d.id,...d.data()}));
+    unsubs=[
+      F.onSnapshot(F.collection(fs,'active_log'),s=>{log=list(s);render()},fail),
+      F.onSnapshot(F.collection(fs,'active_steps'),s=>{steps=list(s);render()},fail),
+      F.onSnapshot(F.collection(fs,'active_rewards'),s=>{rewards=list(s);render();
+        if(role==='coach'&&s.empty&&!s.metadata.fromCache&&!seen.seeded){seen.seeded=true;DEFAULTS.forEach(([id,name,cost])=>write(store.set('active_rewards',id,{name,cost})))}},fail),
+      F.onSnapshot(F.doc(fs,'active_meta','message'),s=>{msg=s.data()?.text||'';render()},fail)];
+  });
+}
+takeSteps();
+if('serviceWorker' in navigator&&!DEMO)navigator.serviceWorker.register('sw.js').catch(e=>console.error(e));
+</script>
+</body>
+</html>
